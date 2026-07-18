@@ -7,7 +7,7 @@
     <title>Debashis Roy — Software Engineer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -26,6 +26,10 @@
                 <a href="#education" data-section="education">Education</a>
                 <a href="#contact" data-section="contact">Contact</a>
             </div>
+            <div class="nav-actions">
+                <a href="DebaLatest.pdf" download class="nav-action-btn coral"><i class="fa-solid fa-download"></i> Download CV</a>
+                <a href="mailto:debashishere007@email.com" class="nav-action-btn"><i class="fa-solid fa-envelope"></i> Email Me</a>
+            </div>
             <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><i class="fa-solid fa-sun icon-sun"></i><i class="fa-solid fa-moon icon-moon"></i></button>
             <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
         </div>
@@ -37,19 +41,17 @@
         <a href="#demos" class="mobile-nav-link">Demos</a>
         <a href="#education" class="mobile-nav-link">Education</a>
         <a href="#contact" class="mobile-nav-link">Contact</a>
+        <div class="overlay-actions">
+            <a href="DebaLatest.pdf" download class="nav-action-btn coral"><i class="fa-solid fa-download"></i> Download CV</a>
+            <a href="mailto:debashishere007@email.com" class="nav-action-btn"><i class="fa-solid fa-envelope"></i> Email Me</a>
+        </div>
     </div>
 
     <!-- ═══════════ HERO ═══════════ -->
     <section class="hero" id="hero">
         <canvas id="heroCanvas"></canvas>
         <div class="hero-content">
-            <div class="hero-stagger hero-badge-group">
-                <div class="hero-badge"><span class="dot"></span>Available for Opportunities</div>
-                <div class="hero-badge-actions">
-                    <a href="DebaLatest.pdf" download class="badge-btn"><i class="fa-solid fa-download"></i> Download CV</a>
-                    <a href="mailto:debashishere007@email.com" class="badge-btn"><i class="fa-solid fa-envelope"></i> Email Me</a>
-                </div>
-            </div>
+            <p class="hero-stagger hero-intro"> Hey, I'm</p>
             <h1 class="hero-stagger hero-name">Debashis<br><span class="accent">Roy</span></h1>
             <p class="hero-stagger hero-role"><span id="typewriter"></span><span class="cursor"></span></p>
             <p class="hero-stagger hero-desc">Software Engineer specializing in backend architecture, cloud infrastructure, and building scalable systems that drive enterprise-grade products.</p>
@@ -58,7 +60,6 @@
                 <a href="#contact" class="btn-secondary">Get in Touch <i class="fa-solid fa-paper-plane"></i></a>
             </div>
         </div>
-        <div class="hero-scroll-hint"><span class="line"></span>Scroll to explore</div>
     </section>
 
     <!-- ═══════════ ABOUT ═══════════ -->
@@ -81,30 +82,90 @@
         </div>
     </section>
 
-    <!-- ═══════════ EXPERIENCE ═══════════ -->
+    <!-- ═══════════ EXPERIENCE — Expand/Collapse ═══════════ -->
     <section class="experience" id="experience">
         <div class="container">
             <div class="section-label reveal">Experience</div>
             <h2 class="section-title reveal reveal-delay-1">Where I've worked</h2>
             <div class="exp-list">
+
+                <!-- InsuredMine -->
                 <div class="exp-card reveal reveal-delay-2">
-                    <div class="exp-header"><div><div class="exp-company">InsuredMine</div><div class="exp-meta"><span class="exp-role">Software Engineer</span><span class="exp-date">May 2022 – Feb 2026</span><span class="exp-type">Hybrid</span></div></div></div>
-                    <div class="exp-details">
-                        <div><div class="exp-item-title"><i class="fa-solid fa-circle"></i> System Modernization & Architecture</div><p class="exp-item-desc">Led the complete re-architecture of the core Reporting module, implementing worker threads for heavy processing and automated scheduling to significantly improve scalability and client data observability. Modernized NowCerts and Sagitta integrations via AWS SQS to improve observability, stability, and scalability. Architected an automated MongoDB Read Replica Auto-Scaling service that reduced infrastructure costs while guaranteeing peak performance during high-load periods.</p></div>
-                        <div><div class="exp-item-title"><i class="fa-solid fa-circle"></i> Cross-Functional Leadership & Enablement</div><p class="exp-item-desc">Continuously upskilled and trained 4+ developers and 5+ QA engineers throughout my tenure on complex AMS integrations and product features. Worked closely with Customer Success and Support teams to capture product requirements for high-value enterprise accounts, translating client needs into technical solutions and resolving high-priority escalations.</p></div>
-                        <div><div class="exp-item-title"><i class="fa-solid fa-circle"></i> Product Ownership & Workflow Execution</div><p class="exp-item-desc">Assumed end-to-end product ownership of the AMS360 OData, NowCerts, and Sagitta AMS integrations. Concurrently managed the Xanatek and ImageRight integrations (Enterprise File Management System) while designing and delivering critical core system automation workflows, including policy lifecycle management.</p></div>
-                        <div><div class="exp-item-title"><i class="fa-solid fa-circle"></i> AI Integration & Process Optimization</div><p class="exp-item-desc">Leveraged advanced AI models, including Gemini, to accelerate the product development lifecycle, optimizing daily workflows and significantly increasing overall task execution speed and productivity.</p></div>
-                        <div><div class="exp-item-title"><i class="fa-solid fa-circle"></i> Strategic Vendor Partnerships</div><p class="exp-item-desc">Collaborated directly with AMS360, Sagitta, NowCerts, and Xanatek engineering teams to drive feature development and continuous updates, significantly boosting client acquisition and retention.</p></div>
+                    <div class="exp-header">
+                        <div class="exp-header-left">
+                            <div class="exp-company">InsuredMine</div>
+                            <div class="exp-meta">
+                                <span class="exp-role">Software Engineer</span>
+                                <span class="exp-date">May 2022 – Feb 2026</span>
+                                <span class="exp-type">Hybrid</span>
+                            </div>
+                            <div class="exp-tech-list">
+                                <span class="exp-tech">Node.js</span>
+                                <span class="exp-tech">Express.js</span>
+                                <span class="exp-tech">TypeScript</span>
+                                <span class="exp-tech">MongoDB</span>
+                                <span class="exp-tech">Redis</span>
+                                <span class="exp-tech">AWS S3</span>
+                                <span class="exp-tech">AWS SQS</span>
+                                <span class="exp-tech">Docker</span>
+                                <span class="exp-tech">CI/CD</span>
+                                <span class="exp-tech">Git</span>
+                                <span class="exp-tech">JWT</span>
+                                <span class="exp-tech">Gen AI</span>
+                            </div>
+                        </div>
+                        <div class="exp-chevron"><i class="fa-solid fa-chevron-down"></i></div>
+                    </div>
+                    <div class="exp-body">
+                        <div class="exp-body-inner">
+                            <div class="exp-details">
+                                <div><div class="exp-item-title"><i class="fa-solid fa-circle"></i> System Modernization & Architecture</div><p class="exp-item-desc">Led the complete re-architecture of the core Reporting module, implementing worker threads for heavy processing and automated scheduling to significantly improve scalability and client data observability. Modernized NowCerts and Sagitta integrations via AWS SQS to improve observability, stability, and scalability. Architected an automated MongoDB Read Replica Auto-Scaling service that reduced infrastructure costs while guaranteeing peak performance during high-load periods.</p></div>
+                                <div><div class="exp-item-title"><i class="fa-solid fa-circle"></i> Cross-Functional Leadership & Enablement</div><p class="exp-item-desc">Continuously upskilled and trained 4+ developers and 5+ QA engineers throughout my tenure on complex AMS integrations and product features. Worked closely with Customer Success and Support teams to capture product requirements for high-value enterprise accounts, translating client needs into technical solutions and resolving high-priority escalations.</p></div>
+                                <div><div class="exp-item-title"><i class="fa-solid fa-circle"></i> Product Ownership & Workflow Execution</div><p class="exp-item-desc">Assumed end-to-end product ownership of the AMS360 OData, NowCerts, and Sagitta AMS integrations. Concurrently managed the Xanatek and ImageRight integrations (Enterprise File Management System) while designing and delivering critical core system automation workflows, including policy lifecycle management.</p></div>
+                                <div><div class="exp-item-title"><i class="fa-solid fa-circle"></i> AI Integration & Process Optimization</div><p class="exp-item-desc">Leveraged advanced AI models, including Gemini, to accelerate the product development lifecycle, optimizing daily workflows and significantly increasing overall task execution speed and productivity.</p></div>
+                                <div><div class="exp-item-title"><i class="fa-solid fa-circle"></i> Strategic Vendor Partnerships</div><p class="exp-item-desc">Collaborated directly with AMS360, Sagitta, NowCerts, and Xanatek engineering teams to drive feature development and continuous updates, significantly boosting client acquisition and retention.</p></div>
+                            </div>
+                        </div>
                     </div>
                 </div>
+
+                <!-- Nawvel -->
                 <div class="exp-card reveal reveal-delay-3">
-                    <div class="exp-header"><div><div class="exp-company">Nawvel</div><div class="exp-meta"><span class="exp-role">Backend Engineer</span><span class="exp-date">Aug 2018 – Sept 2019</span><span class="exp-type">Remote</span></div></div></div>
-                    <div class="exp-details">
-                        <div><div class="exp-item-title"><i class="fa-solid fa-circle"></i> Product Strategy & MVP Delivery</div><p class="exp-item-desc">Co-led cross-functional product definition in direct collaboration with founders and design teams, translating a user-centered vision into the learning platform's first production-ready MVP. Drove the end-to-end product development lifecycle, encompassing feature ideation, UI wireframing, technical specification, final implementation, and Unit/Integration Testing.</p></div>
-                        <div><div class="exp-item-title"><i class="fa-solid fa-circle"></i> Development, Testing & Framework Migration</div><p class="exp-item-desc">Took full ownership of backend development to build all features of the product. Proactively rapidly upskilled in NestJS to spearhead a strategic architectural migration from a basic Node.js/Express application to a robust NestJS/TypeScript framework, successfully balancing speed-to-market.</p></div>
-                        <div><div class="exp-item-title"><i class="fa-solid fa-circle"></i> Agile Execution & Technical Growth</div><p class="exp-item-desc">Managed sprint deliverables, feature backlogs, and technical workflows using Jira to ensure on-time delivery of critical backend systems. Executed complex development tasks under the mentorship of a Senior Full Stack and Data Engineer, accelerating technical proficiency while establishing foundational best practices for the platform.</p></div>
+                    <div class="exp-header">
+                        <div class="exp-header-left">
+                            <div class="exp-company">Nawvel</div>
+                            <div class="exp-meta">
+                                <span class="exp-role">Backend Engineer</span>
+                                <span class="exp-date">Aug 2018 – Sept 2019</span>
+                                <span class="exp-type">Remote</span>
+                            </div>
+                            <div class="exp-tech-list">
+                                <span class="exp-tech">Node.js</span>
+                                <span class="exp-tech">Express.js</span>
+                                <span class="exp-tech">NestJS</span>
+                                <span class="exp-tech">TypeScript</span>
+                                <span class="exp-tech">MongoDB</span>
+                                <span class="exp-tech">JWT</span>
+                                <span class="exp-tech">Firebase</span>
+                                <span class="exp-tech">AWS S3</span>
+                                <span class="exp-tech">Docker</span>
+                                <span class="exp-tech">CI/CD</span>
+                                <span class="exp-tech">GitFlow</span>
+                            </div>
+                        </div>
+                        <div class="exp-chevron"><i class="fa-solid fa-chevron-down"></i></div>
+                    </div>
+                    <div class="exp-body">
+                        <div class="exp-body-inner">
+                            <div class="exp-details">
+                                <div><div class="exp-item-title"><i class="fa-solid fa-circle"></i> Product Strategy & MVP Delivery</div><p class="exp-item-desc">Co-led cross-functional product definition in direct collaboration with founders and design teams, translating a user-centered vision into the learning platform's first production-ready MVP. Drove the end-to-end product development lifecycle, encompassing feature ideation, UI wireframing, technical specification, final implementation, and Unit/Integration Testing.</p></div>
+                                <div><div class="exp-item-title"><i class="fa-solid fa-circle"></i> Development, Testing & Framework Migration</div><p class="exp-item-desc">Took full ownership of backend development to build all features of the product. Proactively rapidly upskilled in NestJS to spearhead a strategic architectural migration from a basic Node.js/Express application to a robust NestJS/TypeScript framework, successfully balancing speed-to-market.</p></div>
+                                <div><div class="exp-item-title"><i class="fa-solid fa-circle"></i> Agile Execution & Technical Growth</div><p class="exp-item-desc">Managed sprint deliverables, feature backlogs, and technical workflows using Jira to ensure on-time delivery of critical backend systems. Executed complex development tasks under the mentorship of a Senior Full Stack and Data Engineer, accelerating technical proficiency while establishing foundational best practices for the platform.</p></div>
+                            </div>
+                        </div>
                     </div>
                 </div>
+
             </div>
         </div>
     </section>
@@ -115,7 +176,6 @@
             <div class="section-label reveal">Demos</div>
             <h2 class="section-title reveal reveal-delay-1">Selected work</h2>
             <div class="demos-grid">
-                <!-- Replace placeholders with your actual projects -->
                 <div class="demo-card reveal reveal-delay-2">
                     <div class="demo-thumb"><i class="fa-solid fa-graduation-cap"></i><span class="demo-num">01</span></div>
                     <div class="demo-info">
@@ -167,19 +227,19 @@
             </div>
             <div class="courses-section reveal reveal-delay-3">
                 <div class="section-label">Certifications</div>
-                <h3 class="section-title" style="font-size:1.3rem;margin-bottom:18px;">Courses & Training</h3>
+                <h3 class="section-title" style="font-size:1.45rem;margin-bottom:22px;">Courses & Training</h3>
                 <div class="course-item"><i class="fa-solid fa-certificate"></i><span>Python for Everybody Specialization (5-Course Series) — Coursera</span><span class="course-date">Apr 2020</span></div>
                 <div class="course-item"><i class="fa-solid fa-certificate"></i><span>Data Science Summer Training (21-Day Intensive Program) — University of Kalyani</span><span class="course-date">Jul 2019</span></div>
             </div>
         </div>
     </section>
 
-    <!-- ═══════════ CONTACT — Interactive Reveal ═══════════ -->
+    <!-- ═══════════ CONTACT ═══════════ -->
     <section class="contact" id="contact">
         <div class="container section-center">
             <div class="section-label reveal">Contact</div>
             <h2 class="section-title reveal reveal-delay-1">Let's work together</h2>
-            <p class="section-subtitle reveal reveal-delay-2">Click any card below to reveal contact details.</p>
+            <p class="section-subtitle reveal reveal-delay-2">Engineering the backbone of products that businesses depend on.</p>
             <div class="contact-grid reveal reveal-delay-3">
                 <div class="contact-card" data-value="debashishere007@email.com">
                     <div class="cc-icon"><i class="fa-solid fa-envelope"></i></div>
@@ -202,10 +262,17 @@
                     <div class="cc-content"><div class="cc-label">Location</div><div class="cc-hint">Click to reveal</div><div class="cc-value">CoochBehar, India</div><div class="cc-actions"><button class="cc-btn cc-copy"><i class="fa-regular fa-copy"></i> Copy</button><a href="https://www.google.com/maps/search/CoochBehar+India" target="_blank" class="cc-btn cc-open"><i class="fa-solid fa-arrow-up-right-from-square"></i> Map</a></div></div>
                 </div>
             </div>
+
+            <!-- Download CV button -->
+            <div class="reveal reveal-delay-3" style="margin-top: 40px;">
+                <a href="DebaLatest.pdf" download class="contact-cv-btn">
+                    <i class="fa-solid fa-download"></i> Download CV
+                </a>
+            </div>
         </div>
     </section>
 
-    <!-- Footer -->
+    <!-- Footer — Centered -->
     <footer class="footer">
         <div class="footer-text">Designed & built by Debashis Roy</div>
         <div class="footer-socials">
