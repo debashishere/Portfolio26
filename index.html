@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>(function(){var t=localStorage.getItem('dr-portfolio-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)document.documentElement.setAttribute('data-theme','dark');})();</script>
+    <title>Debashis Roy — Software Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="loader_container"><div class="loader"></div><div class="loader-brand">d<span>.</span>roy</div></div>
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="#hero" class="nav-logo">d<span>.</span>roy</a>
+        <div class="nav-right">
+            <div class="nav-links" id="navLinks">
+                <a href="#about" data-section="about">About</a>
+                <a href="#experience" data-section="experience">Experience</a>
+                <a href="#demos" data-section="demos">Demos</a>
+                <a href="#education" data-section="education">Education</a>
+                <a href="#contact" data-section="contact">Contact</a>
+            </div>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><i class="fa-solid fa-sun icon-sun"></i><i class="fa-solid fa-moon icon-moon"></i></button>
+            <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <div class="nav-overlay" id="navOverlay">
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#experience" class="mobile-nav-link">Experience</a>
+        <a href="#demos" class="mobile-nav-link">Demos</a>
+        <a href="#education" class="mobile-nav-link">Education</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+    </div>
+
+    <!-- ═══════════ HERO ═══════════ -->
+    <section class="hero" id="hero">
+        <canvas id="heroCanvas"></canvas>
+        <div class="hero-content">
+            <div class="hero-stagger hero-badge-group">
+                <div class="hero-badge"><span class="dot"></span>Available for Opportunities</div>
+                <div class="hero-badge-actions">
+                    <a href="DebaLatest.pdf" download class="badge-btn"><i class="fa-solid fa-download"></i> Download CV</a>
+                    <a href="mailto:debashishere007@email.com" class="badge-btn"><i class="fa-solid fa-envelope"></i> Email Me</a>
+                </div>
+            </div>
+            <h1 class="hero-stagger hero-name">Debashis<br><span class="accent">Roy</span></h1>
+            <p class="hero-stagger hero-role"><span id="typewriter"></span><span class="cursor"></span></p>
+            <p class="hero-stagger hero-desc">Software Engineer specializing in backend architecture, cloud infrastructure, and building scalable systems that drive enterprise-grade products.</p>
+            <div class="hero-stagger hero-ctas">
+                <a href="#demos" class="btn-primary">View Demos <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#contact" class="btn-secondary">Get in Touch <i class="fa-solid fa-paper-plane"></i></a>
+            </div>
+        </div>
+        <div class="hero-scroll-hint"><span class="line"></span>Scroll to explore</div>
+    </section>
+
+    <!-- ═══════════ ABOUT ═══════════ -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-label reveal">About</div>
+            <div class="about-grid">
+                <div class="about-text reveal reveal-delay-1">
+                    <p>I'm a <strong>Software Engineer</strong> with deep expertise in backend systems, cloud-native architecture, and product engineering. Over 3+ years at <strong>InsuredMine</strong>, I led the re-architecture of core reporting modules, built automated scaling services, and owned enterprise integrations with platforms like AMS360, Sagitta, and NowCerts.</p>
+                    <p>I thrive at the intersection of <strong>technical depth and cross-functional leadership</strong> — mentoring developers, collaborating with customer success teams, and translating complex client needs into robust, scalable solutions. I'm also passionate about leveraging <strong>AI and modern tooling</strong> to accelerate development workflows.</p>
+                    <p>Before InsuredMine, I co-built the MVP for an ed-tech learning platform at <strong>Nawvel</strong>, driving the entire backend from ideation to production using NestJS and TypeScript.</p>
+                </div>
+                <div class="about-stats reveal reveal-delay-2">
+                    <div class="stat-card"><div class="stat-number">3+</div><div class="stat-label">Years Experience</div></div>
+                    <div class="stat-card"><div class="stat-number">15+</div><div class="stat-label">Technologies</div></div>
+                    <div class="stat-card"><div class="stat-number">5+</div><div class="stat-label">AMS Integrations</div></div>
+                    <div class="stat-card"><div class="stat-number">4+</div><div class="stat-label">Developers Mentored</div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ EXPERIENCE ═══════════ -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <div class="section-label reveal">Experience</div>
+            <h2 class="section-title reveal reveal-delay-1">Where I've worked</h2>
+            <div class="exp-list">
+                <div class="exp-card reveal reveal-delay-2">
+                    <div class="exp-header"><div><div class="exp-company">InsuredMine</div><div class="exp-meta"><span class="exp-role">Software Engineer</span><span class="exp-date">May 2022 – Feb 2026</span><span class="exp-type">Hybrid</span></div></div></div>
+                    <div class="exp-details">
+                        <div><div class="exp-item-title"><i class="fa-solid fa-circle"></i> System Modernization & Architecture</div><p class="exp-item-desc">Led the complete re-architecture of the core Reporting module, implementing worker threads for heavy processing and automated scheduling to significantly improve scalability and client data observability. Modernized NowCerts and Sagitta integrations via AWS SQS to improve observability, stability, and scalability. Architected an automated MongoDB Read Replica Auto-Scaling service that reduced infrastructure costs while guaranteeing peak performance during high-load periods.</p></div>
+                        <div><div class="exp-item-title"><i class="fa-solid fa-circle"></i> Cross-Functional Leadership & Enablement</div><p class="exp-item-desc">Continuously upskilled and trained 4+ developers and 5+ QA engineers throughout my tenure on complex AMS integrations and product features. Worked closely with Customer Success and Support teams to capture product requirements for high-value enterprise accounts, translating client needs into technical solutions and resolving high-priority escalations.</p></div>
+                        <div><div class="exp-item-title"><i class="fa-solid fa-circle"></i> Product Ownership & Workflow Execution</div><p class="exp-item-desc">Assumed end-to-end product ownership of the AMS360 OData, NowCerts, and Sagitta AMS integrations. Concurrently managed the Xanatek and ImageRight integrations (Enterprise File Management System) while designing and delivering critical core system automation workflows, including policy lifecycle management.</p></div>
+                        <div><div class="exp-item-title"><i class="fa-solid fa-circle"></i> AI Integration & Process Optimization</div><p class="exp-item-desc">Leveraged advanced AI models, including Gemini, to accelerate the product development lifecycle, optimizing daily workflows and significantly increasing overall task execution speed and productivity.</p></div>
+                        <div><div class="exp-item-title"><i class="fa-solid fa-circle"></i> Strategic Vendor Partnerships</div><p class="exp-item-desc">Collaborated directly with AMS360, Sagitta, NowCerts, and Xanatek engineering teams to drive feature development and continuous updates, significantly boosting client acquisition and retention.</p></div>
+                    </div>
+                </div>
+                <div class="exp-card reveal reveal-delay-3">
+                    <div class="exp-header"><div><div class="exp-company">Nawvel</div><div class="exp-meta"><span class="exp-role">Backend Engineer</span><span class="exp-date">Aug 2018 – Sept 2019</span><span class="exp-type">Remote</span></div></div></div>
+                    <div class="exp-details">
+                        <div><div class="exp-item-title"><i class="fa-solid fa-circle"></i> Product Strategy & MVP Delivery</div><p class="exp-item-desc">Co-led cross-functional product definition in direct collaboration with founders and design teams, translating a user-centered vision into the learning platform's first production-ready MVP. Drove the end-to-end product development lifecycle, encompassing feature ideation, UI wireframing, technical specification, final implementation, and Unit/Integration Testing.</p></div>
+                        <div><div class="exp-item-title"><i class="fa-solid fa-circle"></i> Development, Testing & Framework Migration</div><p class="exp-item-desc">Took full ownership of backend development to build all features of the product. Proactively rapidly upskilled in NestJS to spearhead a strategic architectural migration from a basic Node.js/Express application to a robust NestJS/TypeScript framework, successfully balancing speed-to-market.</p></div>
+                        <div><div class="exp-item-title"><i class="fa-solid fa-circle"></i> Agile Execution & Technical Growth</div><p class="exp-item-desc">Managed sprint deliverables, feature backlogs, and technical workflows using Jira to ensure on-time delivery of critical backend systems. Executed complex development tasks under the mentorship of a Senior Full Stack and Data Engineer, accelerating technical proficiency while establishing foundational best practices for the platform.</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ DEMOS ═══════════ -->
+    <section class="demos" id="demos">
+        <div class="container">
+            <div class="section-label reveal">Demos</div>
+            <h2 class="section-title reveal reveal-delay-1">Selected work</h2>
+            <div class="demos-grid">
+                <!-- Replace placeholders with your actual projects -->
+                <div class="demo-card reveal reveal-delay-2">
+                    <div class="demo-thumb"><i class="fa-solid fa-graduation-cap"></i><span class="demo-num">01</span></div>
+                    <div class="demo-info">
+                        <h3 class="demo-name">Learning Platform API</h3>
+                        <p class="demo-desc">Full-featured backend for an ed-tech platform with user management, course enrollment, progress tracking, and role-based access control.</p>
+                        <div class="demo-tags"><span class="demo-tag">NestJS</span><span class="demo-tag">TypeScript</span><span class="demo-tag">MongoDB</span><span class="demo-tag">JWT</span></div>
+                        <div class="demo-links"><a href="https://github.com/debashishere" target="_blank" class="demo-link"><i class="fa-brands fa-github"></i> Source</a></div>
+                    </div>
+                </div>
+                <div class="demo-card reveal reveal-delay-3">
+                    <div class="demo-thumb"><i class="fa-solid fa-comments"></i><span class="demo-num">02</span></div>
+                    <div class="demo-info">
+                        <h3 class="demo-name">Real-time Chat System</h3>
+                        <p class="demo-desc">Scalable messaging app with WebSocket support, presence tracking, message history, and Redis-backed session management.</p>
+                        <div class="demo-tags"><span class="demo-tag">Node.js</span><span class="demo-tag">Socket.io</span><span class="demo-tag">Redis</span><span class="demo-tag">Express</span></div>
+                        <div class="demo-links"><a href="https://github.com/debashishere" target="_blank" class="demo-link"><i class="fa-brands fa-github"></i> Source</a></div>
+                    </div>
+                </div>
+                <div class="demo-card reveal reveal-delay-3">
+                    <div class="demo-thumb"><i class="fa-solid fa-cubes"></i><span class="demo-num">03</span></div>
+                    <div class="demo-info">
+                        <h3 class="demo-name">Microservice Orchestrator</h3>
+                        <p class="demo-desc">Containerized microservice architecture with automated pipelines, service discovery, health monitoring, and queue-based communication.</p>
+                        <div class="demo-tags"><span class="demo-tag">Docker</span><span class="demo-tag">AWS ECS</span><span class="demo-tag">AWS SQS</span><span class="demo-tag">CI/CD</span></div>
+                        <div class="demo-links"><a href="https://github.com/debashishere" target="_blank" class="demo-link"><i class="fa-brands fa-github"></i> Source</a></div>
+                    </div>
+                </div>
+                <div class="demo-card reveal reveal-delay-4">
+                    <div class="demo-thumb"><i class="fa-solid fa-chart-line"></i><span class="demo-num">04</span></div>
+                    <div class="demo-info">
+                        <h3 class="demo-name">Data Pipeline Tool</h3>
+                        <p class="demo-desc">Automated ETL pipeline with scheduling, error handling, and configurable connectors for multiple data sources.</p>
+                        <div class="demo-tags"><span class="demo-tag">Python</span><span class="demo-tag">SQL</span><span class="demo-tag">AWS S3</span><span class="demo-tag">MongoDB</span></div>
+                        <div class="demo-links"><a href="https://github.com/debashishere" target="_blank" class="demo-link"><i class="fa-brands fa-github"></i> Source</a></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ EDUCATION ═══════════ -->
+    <section class="education" id="education">
+        <div class="container">
+            <div class="section-label reveal">Education</div>
+            <h2 class="section-title reveal reveal-delay-1">Academic background</h2>
+            <div class="edu-grid">
+                <div class="edu-card reveal reveal-delay-2"><div class="edu-degree">Bachelor of Technology in Information Technology</div><div class="edu-school">University of Kalyani</div><div class="edu-date">2016 – 2020</div><div class="edu-location">Kalyani, West Bengal, India</div></div>
+                <div class="edu-card reveal reveal-delay-3"><div class="edu-degree">Higher Secondary Education</div><div class="edu-school">Arcadia Academy</div><div class="edu-date">2014 – 2016</div><div class="edu-location">Kota, Rajasthan, India</div></div>
+            </div>
+            <div class="courses-section reveal reveal-delay-3">
+                <div class="section-label">Certifications</div>
+                <h3 class="section-title" style="font-size:1.3rem;margin-bottom:18px;">Courses & Training</h3>
+                <div class="course-item"><i class="fa-solid fa-certificate"></i><span>Python for Everybody Specialization (5-Course Series) — Coursera</span><span class="course-date">Apr 2020</span></div>
+                <div class="course-item"><i class="fa-solid fa-certificate"></i><span>Data Science Summer Training (21-Day Intensive Program) — University of Kalyani</span><span class="course-date">Jul 2019</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ CONTACT — Interactive Reveal ═══════════ -->
+    <section class="contact" id="contact">
+        <div class="container section-center">
+            <div class="section-label reveal">Contact</div>
+            <h2 class="section-title reveal reveal-delay-1">Let's work together</h2>
+            <p class="section-subtitle reveal reveal-delay-2">Click any card below to reveal contact details.</p>
+            <div class="contact-grid reveal reveal-delay-3">
+                <div class="contact-card" data-value="debashishere007@email.com">
+                    <div class="cc-icon"><i class="fa-solid fa-envelope"></i></div>
+                    <div class="cc-content"><div class="cc-label">Email</div><div class="cc-hint">Click to reveal</div><div class="cc-value">debashishere007@email.com</div><div class="cc-actions"><button class="cc-btn cc-copy"><i class="fa-regular fa-copy"></i> Copy</button><a href="mailto:debashishere007@email.com" class="cc-btn cc-open"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open</a></div></div>
+                </div>
+                <div class="contact-card" data-value="+91 7003637367">
+                    <div class="cc-icon"><i class="fa-solid fa-phone"></i></div>
+                    <div class="cc-content"><div class="cc-label">Phone</div><div class="cc-hint">Click to reveal</div><div class="cc-value">+91 7003637367</div><div class="cc-actions"><button class="cc-btn cc-copy"><i class="fa-regular fa-copy"></i> Copy</button><a href="tel:+917003637367" class="cc-btn cc-open"><i class="fa-solid fa-phone"></i> Call</a></div></div>
+                </div>
+                <div class="contact-card" data-value="https://github.com/debashishere">
+                    <div class="cc-icon"><i class="fa-brands fa-github"></i></div>
+                    <div class="cc-content"><div class="cc-label">GitHub</div><div class="cc-hint">Click to reveal</div><div class="cc-value">github.com/debashishere</div><div class="cc-actions"><button class="cc-btn cc-copy"><i class="fa-regular fa-copy"></i> Copy</button><a href="https://github.com/debashishere" target="_blank" class="cc-btn cc-open"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open</a></div></div>
+                </div>
+                <div class="contact-card" data-value="https://www.linkedin.com/in/debashishere">
+                    <div class="cc-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                    <div class="cc-content"><div class="cc-label">LinkedIn</div><div class="cc-hint">Click to reveal</div><div class="cc-value">linkedin.com/in/debashishere</div><div class="cc-actions"><button class="cc-btn cc-copy"><i class="fa-regular fa-copy"></i> Copy</button><a href="https://www.linkedin.com/in/debashishere" target="_blank" class="cc-btn cc-open"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open</a></div></div>
+                </div>
+                <div class="contact-card" data-value="CoochBehar, India">
+                    <div class="cc-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <div class="cc-content"><div class="cc-label">Location</div><div class="cc-hint">Click to reveal</div><div class="cc-value">CoochBehar, India</div><div class="cc-actions"><button class="cc-btn cc-copy"><i class="fa-regular fa-copy"></i> Copy</button><a href="https://www.google.com/maps/search/CoochBehar+India" target="_blank" class="cc-btn cc-open"><i class="fa-solid fa-arrow-up-right-from-square"></i> Map</a></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-text">Designed & built by Debashis Roy</div>
+        <div class="footer-socials">
+            <a href="https://github.com/debashishere" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/debashishere" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="mailto:debashishere007@email.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></button>
+    <div class="toast" id="toast"><i class="fa-solid fa-check-circle"></i><span id="toastMsg"></span></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
