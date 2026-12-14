@@ -112,7 +112,7 @@
     window.addEventListener('resize', function () { boxes.forEach(function (b) { b.x = Math.random() * W; b.y = Math.random() * H; }); dots.forEach(function (d) { d.x = Math.random() * W; d.y = Math.random() * H; }); });
 
     /* ── Typewriter ── */
-    var roles = ['Software Engineer', 'Backend Architect', 'Cloud Infrastructure Specialist', 'Node.js & NestJS Developer', 'AI-Enhanced Builder'];
+    var roles = ['Software Engineer', 'Solution Architect', 'Cloud Infrastructure Specialist', 'Product Builder', 'AI-Enhanced Builder'];
     var ri = 0, ci = 0, del = false, tEl = document.getElementById('typewriter');
     function tw() { var c = roles[ri]; if (del) { tEl.textContent = c.substring(0, ci - 1); ci--; } else { tEl.textContent = c.substring(0, ci + 1); ci++; } var d = del ? 35 : 75; if (!del && ci === c.length) { d = 2000; del = true; } else if (del && ci === 0) { del = false; ri = (ri + 1) % roles.length; d = 350; } setTimeout(tw, d); }
     setTimeout(tw, 800);
