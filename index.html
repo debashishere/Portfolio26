@@ -1,9 +1,8 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script>(function(){var t=localStorage.getItem('dr-portfolio-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)document.documentElement.setAttribute('data-theme','dark');})();</script>
     <title>Debashis Roy — Software Engineer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -40,7 +39,6 @@
                 <a href="#education" data-section="education">Education</a>
                 <a href="#contact" data-section="contact">Contact</a>
             </div>
-            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><i class="fa-solid fa-sun icon-sun"></i><i class="fa-solid fa-moon icon-moon"></i></button>
             <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
         </div>
     </nav>
@@ -53,25 +51,30 @@
         <a href="#education" class="mobile-nav-link">Education</a>
         <a href="#contact" class="mobile-nav-link">Contact</a>
         <div class="overlay-actions">
-            <a href="https://drive.google.com/file/d/1uviTAvsA0mSjbMigx05IuSy8ZEsaU3yI/view?usp=share_link" download class="nav-action-btn coral"><i class="fa-solid fa-download"></i> Download CV</a>
             <a href="mailto:debashishere007@email.com" class="nav-action-btn"><i class="fa-solid fa-envelope"></i> Email Me</a>
         </div>
     </div>
 
     <!-- ═══════════ HERO ═══════════ -->
     <section class="hero" id="hero">
-        <canvas id="heroCanvas"></canvas>
-        <div class="hero-content">
-            <p class="hero-stagger hero-intro">Hey, Myself</p>
-            <h1 class="hero-stagger hero-name">
-                <span class="hero-first">Debashis</span>
-                <span class="hero-last accent">Roy</span>
-            </h1>
-            <p class="hero-stagger hero-role"><span id="typewriter"></span><span class="cursor"></span></p>
-            <p class="hero-stagger hero-desc">Software Engineer specializing in scalable solution architecture, cloud infrastructure, and building scalable systems that drive enterprise-grade products.</p>
-            <div class="hero-stagger hero-ctas">
-                <a href="#projects" class="btn-primary">View Projects <i class="fa-solid fa-arrow-right"></i></a>
-                <a href="#contact" class="btn-secondary">Get in Touch <i class="fa-solid fa-paper-plane"></i></a>
+        <div class="hero-orbs" aria-hidden="true">
+            <span class="hero-orb hero-orb-1"></span>
+            <span class="hero-orb hero-orb-2"></span>
+            <span class="hero-orb hero-orb-3"></span>
+        </div>
+        <div class="hero-glass-box" id="heroGlassBox">
+            <div class="hero-content hero-glass-card" id="heroGlassCard">
+                <p class="hero-stagger hero-intro">Hey, Myself</p>
+                <h1 class="hero-stagger hero-name">
+                    <span class="hero-first">Debashis</span>
+                    <span class="hero-last accent">Roy</span>
+                </h1>
+                <p class="hero-stagger hero-role"><span id="typewriter"></span><span class="cursor"></span></p>
+                <p class="hero-stagger hero-desc">Software Engineer specializing in scalable solution architecture, cloud infrastructure, and building scalable systems that drive enterprise-grade products.</p>
+                <div class="hero-stagger hero-ctas">
+                    <a href="#projects" class="btn-primary">View Projects <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#contact" class="btn-secondary">Get in Touch <i class="fa-solid fa-paper-plane"></i></a>
+                </div>
             </div>
         </div>
     </section>
@@ -581,11 +584,6 @@
                     <div class="cc-icon"><i class="fa-solid fa-location-dot"></i></div>
                     <div class="cc-content"><div class="cc-label">Location</div><div class="cc-hint">Click to reveal</div><div class="cc-value">CoochBehar, India</div><div class="cc-actions"><button class="cc-btn cc-copy"><i class="fa-regular fa-copy"></i> Copy</button><a href="https://www.google.com/maps/search/CoochBehar+India" target="_blank" class="cc-btn cc-open"><i class="fa-solid fa-arrow-up-right-from-square"></i> Map</a></div></div>
                 </div>
-            </div>
-            <div class="reveal reveal-delay-3" style="margin-top: 40px;">
-                <a href="https://drive.google.com/file/d/1uviTAvsA0mSjbMigx05IuSy8ZEsaU3yI/view?usp=share_link" download class="contact-cv-btn">
-                    <i class="fa-solid fa-download"></i> Download CV
-                </a>
             </div>
         </div>
     </section>
