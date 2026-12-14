@@ -38,18 +38,24 @@
     canvas.addEventListener('mouseleave', function () { mouse.x = mouse.y = -9999; });
 
     var pal = [
-        { box: '#2A9D8F', lid: '#238a7d', ribbon: '#ffffff', bow: '#ffffff' },
-        { box: '#264653', lid: '#1d3a44', ribbon: '#E9C46A', bow: '#E9C46A' },
-        { box: '#E9C46A', lid: '#d4b25e', ribbon: '#264653', bow: '#264653' },
-        { box: '#F4A261', lid: '#db9156', ribbon: '#ffffff', bow: '#ffffff' },
-        { box: '#E76F51', lid: '#d16347', ribbon: '#ffffff', bow: '#ffffff' },
-        { box: '#2A9D8F', lid: '#238a7d', ribbon: '#E9C46A', bow: '#E9C46A' },
-        { box: '#264653', lid: '#1d3a44', ribbon: '#ffffff', bow: '#ffffff' },
-        { box: '#E9C46A', lid: '#d4b25e', ribbon: '#ffffff', bow: '#ffffff' },
-        { box: '#F4A261', lid: '#db9156', ribbon: '#264653', bow: '#264653' },
-        { box: '#E76F51', lid: '#d16347', ribbon: '#E9C46A', bow: '#E9C46A' }
+        { box: '#1ec8b4', lid: '#16a393', ribbon: '#ffffff', bow: '#ffffff' },
+        { box: '#2d7ea3', lid: '#20617f', ribbon: '#ffd166', bow: '#ffd166' },
+        { box: '#f7c948', lid: '#dfa91e', ribbon: '#1d3557', bow: '#1d3557' },
+        { box: '#ff9233', lid: '#e07418', ribbon: '#ffffff', bow: '#ffffff' },
+        { box: '#ff5e47', lid: '#df412b', ribbon: '#ffffff', bow: '#ffffff' },
+        { box: '#1ec8b4', lid: '#16a393', ribbon: '#ffd166', bow: '#ffd166' },
+        { box: '#2d7ea3', lid: '#20617f', ribbon: '#ffffff', bow: '#ffffff' },
+        { box: '#f7c948', lid: '#dfa91e', ribbon: '#ffffff', bow: '#ffffff' },
+        { box: '#ff9233', lid: '#e07418', ribbon: '#1d3557', bow: '#1d3557' },
+        { box: '#ff5e47', lid: '#df412b', ribbon: '#ffd166', bow: '#ffd166' }
     ];
-    var skills = ['Node.js','Express.js','NestJS','TypeScript','Python','C / C++','SQL','HTML/CSS','MongoDB','Redis','Firebase','AWS S3','AWS SQS','Docker','CI/CD','Git','JWT','Gen AI','Figma','Jira'];
+    var skills = [
+        'Python', 'TypeScript', 'JavaScript', 'SQL', 'React.js', 'HTML5', 'CSS3', 'C / C++',
+        'FastAPI', 'Node.js', 'NestJS', 'Express.js', 'Kafka', 'REST APIs', 'Microservices', 'ETL',
+        'MongoDB', 'PostgreSQL', 'Redis (Lua)', 'Elasticsearch', 'SQLite',
+        'AWS ECS', 'AWS Lambda', 'AWS SQS', 'AWS S3', 'API Gateway', 'Docker', 'CI/CD', 'Jest', 'Git', 'Jira',
+        'Agentic AI', 'MCP', 'RAG', 'FAISS', 'CLIP', 'SigLIP', 'DINOv2', 'Docling', 'SciPy'
+    ];
 
     function rr(x, y, w, h, r) { r = Math.min(r, w / 2, h / 2); ctx.beginPath(); ctx.moveTo(x + r, y); ctx.lineTo(x + w - r, y); ctx.arcTo(x + w, y, x + w, y + r, r); ctx.lineTo(x + w, y + h - r); ctx.arcTo(x + w, y + h, x + w - r, y + h, r); ctx.lineTo(x + r, y + h); ctx.arcTo(x, y + h, x, y + h - r, r); ctx.lineTo(x, y + r); ctx.arcTo(x, y, x + r, y, r); ctx.closePath(); }
 
@@ -61,12 +67,12 @@
         ctx.beginPath(); ctx.ellipse(0, bh / 2 + s * 0.06, bw / 2 + lO, s * 0.035, 0, 0, Math.PI * 2); ctx.fill();
         ctx.fillStyle = p.box; rr(-bw / 2, -bh / 2, bw, bh, cr); ctx.fill();
         ctx.fillStyle = 'rgba(0,0,0,0.06)'; rr(-bw / 2, bh * 0.05, bw, bh / 2 - bh * 0.05, cr); ctx.fill();
-        ctx.save(); ctx.globalAlpha = b.alpha * 0.25; ctx.fillStyle = p.ribbon; rr(-rW / 2, -bh / 2, rW, bh, 0); ctx.fill(); ctx.restore();
-        ctx.save(); ctx.globalAlpha = b.alpha * 0.15; ctx.fillStyle = p.ribbon; rr(-bw / 2, -Math.max(2, rW * 0.7) / 2 + bh * 0.05, bw, Math.max(2, rW * 0.7), 0); ctx.fill(); ctx.restore();
-        if (b.skill) { ctx.save(); ctx.font = '600 ' + b.fs + 'px "Roboto Slab",serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.shadowColor = 'rgba(0,0,0,0.4)'; ctx.shadowBlur = 2; ctx.shadowOffsetY = 1; ctx.fillStyle = '#ffffff'; ctx.fillText(b.skill, 0, bh * 0.06); ctx.restore(); }
+        ctx.save(); ctx.globalAlpha = b.alpha * 0.45; ctx.fillStyle = p.ribbon; rr(-rW / 2, -bh / 2, rW, bh, 0); ctx.fill(); ctx.restore();
+        ctx.save(); ctx.globalAlpha = b.alpha * 0.3; ctx.fillStyle = p.ribbon; rr(-bw / 2, -Math.max(2, rW * 0.7) / 2 + bh * 0.05, bw, Math.max(2, rW * 0.7), 0); ctx.fill(); ctx.restore();
+        if (b.skill) { ctx.save(); ctx.font = '600 ' + b.fs + 'px "Roboto Slab",serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.shadowColor = 'rgba(0,0,0,0.45)'; ctx.shadowBlur = 2; ctx.shadowOffsetY = 1; ctx.fillStyle = '#ffffff'; ctx.fillText(b.skill, 0, bh * 0.06); ctx.restore(); }
         ctx.fillStyle = p.lid; rr(-bw / 2 - lO, -bh / 2 - lH, bw + lO * 2, lH, cr); ctx.fill();
-        ctx.fillStyle = 'rgba(255,255,255,0.1)'; rr(-bw / 2 - lO, -bh / 2 - lH, bw + lO * 2, lH * 0.4, cr); ctx.fill();
-        ctx.save(); ctx.globalAlpha = b.alpha * 0.3; ctx.fillStyle = p.ribbon; rr(-rW / 2, -bh / 2 - lH, rW, lH, 0); ctx.fill(); ctx.restore();
+        ctx.fillStyle = 'rgba(255,255,255,0.16)'; rr(-bw / 2 - lO, -bh / 2 - lH, bw + lO * 2, lH * 0.4, cr); ctx.fill();
+        ctx.save(); ctx.globalAlpha = b.alpha * 0.5; ctx.fillStyle = p.ribbon; rr(-rW / 2, -bh / 2 - lH, rW, lH, 0); ctx.fill(); ctx.restore();
         var by = -bh / 2 - lH, lw = s * 0.12, lh = s * 0.08, kr = Math.max(1, s * 0.035);
         ctx.fillStyle = p.bow;
         ctx.beginPath(); ctx.ellipse(-lw * 0.5, by - lh * 0.4, lw, lh, -0.4, 0, Math.PI * 2); ctx.fill();
@@ -81,7 +87,18 @@
         ctx.restore();
     }
 
-    function mkBox(skill, init) { ctx.font = '600 11px "Roboto Slab",serif'; var tw = ctx.measureText(skill).width, bw = Math.max(44, Math.min(94, tw + 22)); return { skill: skill, size: bw, fs: Math.max(7.5, Math.min(12.5, bw * 0.15)), x: Math.random() * W, y: init ? Math.random() * H : H + bw * 2, vy: -(Math.random() * 0.3 + 0.1), vx: (Math.random() - 0.5) * 0.15, rotation: (Math.random() - 0.5) * 0.2, rotSpeed: (Math.random() - 0.5) * 0.0015, wP: Math.random() * Math.PI * 2, wS: Math.random() * 0.01 + 0.003, wA: Math.random() * 0.35 + 0.12, alpha: Math.random() * 0.3 + 0.18, aP: Math.random() * Math.PI * 2, pal: pal[Math.floor(Math.random() * pal.length)] }; }
+    function mkBox(skill, init) {
+        ctx.font = '600 9px "Roboto Slab",serif';
+        var tw = ctx.measureText(skill).width;
+        var bw = Math.max(32, Math.min(64, tw + 12));
+        var fs = Math.max(6.2, Math.min(9, bw * 0.145));
+        ctx.font = '600 ' + fs + 'px "Roboto Slab",serif';
+        var actualTw = ctx.measureText(skill).width;
+        if (actualTw > bw - 8) {
+            fs = Math.max(5.5, fs * ((bw - 8) / actualTw));
+        }
+        return { skill: skill, size: bw, fs: fs, x: Math.random() * W, y: init ? Math.random() * H : H + bw * 2, vy: -(Math.random() * 0.3 + 0.1), vx: (Math.random() - 0.5) * 0.15, rotation: (Math.random() - 0.5) * 0.2, rotSpeed: (Math.random() - 0.5) * 0.0015, wP: Math.random() * Math.PI * 2, wS: Math.random() * 0.01 + 0.003, wA: Math.random() * 0.35 + 0.12, alpha: Math.random() * 0.25 + 0.58, aP: Math.random() * Math.PI * 2, pal: pal[Math.floor(Math.random() * pal.length)] };
+    }
     function mkDot(init) { return { x: Math.random() * W, y: init ? Math.random() * H : H + 8, r: Math.random() * 1.2 + 0.3, vy: -(Math.random() * 0.12 + 0.03), vx: (Math.random() - 0.5) * 0.06, alpha: Math.random() * 0.12 + 0.03, ph: Math.random() * Math.PI * 2 }; }
 
     function initCanvas() { boxes = []; dots = []; for (var i = 0; i < skills.length; i++) boxes.push(mkBox(skills[i], true)); for (var d = 0; d < 30; d++) dots.push(mkDot(true)); if (!running) { running = true; loop(); } }
@@ -123,6 +140,19 @@
             var wasOpen = card.classList.contains('open');
             document.querySelectorAll('.exp-card.open').forEach(function (c) { c.classList.remove('open'); });
             if (!wasOpen) card.classList.add('open');
+        });
+    });
+
+    /* ── Project Details Expand/Collapse ── */
+    document.querySelectorAll('.project-toggle').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            var card = btn.closest('.project-card');
+            var details = document.getElementById(btn.getAttribute('aria-controls'));
+            var label = btn.querySelector('.project-toggle-label');
+            var isOpen = card.classList.toggle('open');
+            btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            if (details) details.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
+            if (label) label.textContent = isOpen ? 'Hide Architecture & Details' : 'View Architecture & What I Built';
         });
     });
 
