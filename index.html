@@ -8,50 +8,233 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 
     <div class="loader_container"><div class="loader"></div><div class="loader-brand">Mr<span>_</span>Roy</div></div>
     <div class="scroll-progress" id="scrollProgress"></div>
 
-    <nav class="nav" id="nav">
-        <a href="#hero" class="nav-logo">
-            <svg class="nav-logo-svg" viewBox="0 0 120 120" width="46" height="46" aria-label="Mr_Roy">
-                <circle cx="60" cy="60" r="57" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.12"/>
-                <polyline points="56,76 67,46 78,76" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" opacity="0.2"/>
-                <polyline points="42,76 63,32 84,76" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" opacity="0.4"/>
-                <polyline points="20,76 52,24 84,76" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round" opacity="0.8"/>
-                <polygon points="20,76 52,24 84,76" fill="currentColor" opacity="0.03"/>
-                <polyline points="46,34 52,24 58,34" fill="currentColor" opacity="0.1"/>
-                <defs><path id="larc" d="M 22,88 A 50,50 0 0,0 98,88"/></defs>
-                <text fill="currentColor" font-family="'Roboto Slab',serif" font-size="11.5" font-weight="700" letter-spacing="2">
-                    <textPath href="#larc" startOffset="50%" text-anchor="middle">Mr<tspan class="logo-dot">_</tspan>Roy</textPath>
-                </text>
-            </svg>
-        </a>
-        <div class="nav-right">
-            <div class="nav-links" id="navLinks">
-                <a href="#about" data-section="about">About</a>
-                <a href="#skills" data-section="skills">Skills</a>
-                <a href="#experience" data-section="experience">Experience</a>
-                <a href="#projects" data-section="projects">Projects</a>
-                <a href="#education" data-section="education">Education</a>
-                <a href="#contact" data-section="contact">Contact</a>
+    <nav class="site-header" id="nav" aria-label="Site navigation">
+        <!-- ═══════════ DESKTOP DUAL-TIER NAVBAR (PPFAS-inspired) ═══════════ -->
+        <div class="hdr-navbar-desktop">
+            <!-- Left Packed Curved Logo & Name Corner (spans top + bottom navbar) -->
+            <div class="hdr-logo-corner">
+                <svg class="hdr-curve-bg" viewBox="0 0 256 102" preserveAspectRatio="none" aria-hidden="true">
+                    <path d="M 0,0 L 256,0 L 256,38 C 216,38 214,102 178,102 L 0,102 Z"/>
+                </svg>
+                <a href="#hero" class="nav-logo hdr-brand-link" aria-label="Mr_Roy — Back to top">
+                    <svg class="nav-logo-svg" viewBox="0 0 120 120" width="46" height="46" aria-hidden="true">
+                        <circle cx="60" cy="60" r="57" fill="none" stroke="currentColor" stroke-width="1.8" opacity="0.18"/>
+                        <polyline points="56,76 67,46 78,76" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" opacity="0.25"/>
+                        <polyline points="42,76 63,32 84,76" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" opacity="0.45"/>
+                        <polyline points="20,76 52,24 84,76" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round" opacity="0.85"/>
+                        <polygon points="20,76 52,24 84,76" fill="currentColor" opacity="0.05"/>
+                        <polyline points="46,34 52,24 58,34" fill="currentColor" opacity="0.12"/>
+                        <defs><path id="larc" d="M 22,88 A 50,50 0 0,0 98,88"/></defs>
+                        <text fill="currentColor" font-family="'Roboto Slab',serif" font-size="11.5" font-weight="700" letter-spacing="2">
+                            <textPath href="#larc" startOffset="50%" text-anchor="middle">Mr<tspan class="logo-dot">_</tspan>Roy</textPath>
+                        </text>
+                    </svg>
+                    <span class="hdr-brand-text">
+                        <span class="hdr-brand-name">Debashis Roy</span>
+                        <span class="hdr-brand-role" data-i18n="brand.role">Software Eng.</span>
+                    </span>
+                </a>
             </div>
-            <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+
+            <!-- Top Utility Bar -->
+            <div class="hdr-utility-bar">
+                <div class="hdr-container">
+                    <div class="hdr-utility-inner">
+                        <ul class="hdr-utility-links">
+                            <li><a href="#about" data-i18n="util.profile">Profile</a></li>
+                            <li><a href="#skills" data-i18n="util.stack">Tech Stack</a></li>
+                            <li><a href="#projects" data-i18n="util.work">Selected Work</a></li>
+                            <li><a href="https://github.com/debashishere" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                            <li><a href="https://www.linkedin.com/in/debashishere" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                        </ul>
+
+                        <div class="hdr-utility-controls">
+                            <div class="hdr-font-controls" role="group" aria-label="Font size controls">
+                                <button type="button" class="hdr-font-btn" id="ppfas-hdr-btn-decrease" data-font-action="decrease" aria-label="Decrease font size" title="Decrease font size">A-</button>
+                                <button type="button" class="hdr-font-btn active" id="ppfas-hdr-btn-reset" data-font-action="reset" aria-label="Reset font size" title="Reset font size">A</button>
+                                <button type="button" class="hdr-font-btn" id="ppfas-hdr-btn-increase" data-font-action="increase" aria-label="Increase font size" title="Increase font size">A+</button>
+                            </div>
+
+                            <div class="hdr-lang-picker">
+                                <i class="fa-solid fa-globe hdr-lang-icon" aria-hidden="true"></i>
+                                <select class="hdr-lang-select translate-lang-select" aria-label="Select language" id="customTranslateSelect">
+                                    <option value="en">English</option>
+                                    <option value="hi">हिन्दी</option>
+                                    <option value="bn">বাংলা</option>
+                                    <option value="mr">मराठी</option>
+                                    <option value="ta">தமிழ்</option>
+                                </select>
+                                <i class="fa-solid fa-chevron-down hdr-lang-caret" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Primary Teal Bar -->
+            <div class="hdr-main-bar">
+                <div class="hdr-container">
+                    <div class="hdr-main-row">
+                        <div class="hdr-main-left">
+                            <ul class="hdr-nav-links" id="navLinks">
+                                <li class="hdr-nav-item"><a href="#hero" data-section="hero" data-i18n="nav.home">Home</a></li>
+                                <li class="hdr-nav-item"><a href="#about" data-section="about" data-i18n="nav.about">About</a></li>
+                                <li class="hdr-nav-item"><a href="#skills" data-section="skills" data-i18n="nav.skills">Skills</a></li>
+                                <li class="hdr-nav-item"><a href="#experience" data-section="experience" data-i18n="nav.experience">Experience</a></li>
+                                <li class="hdr-nav-item hdr-dropdown">
+                                    <a href="#projects" class="hdr-dropdown-toggle" data-section="projects" aria-haspopup="true" aria-expanded="false">
+                                        <span data-i18n="nav.projects">Projects</span>
+                                        <i class="fa-solid fa-chevron-down hdr-dd-arrow" aria-hidden="true"></i>
+                                    </a>
+                                    <ul class="hdr-dropdown-menu" aria-label="Projects submenu">
+                                        <li><a href="#project-spoileralert" data-i18n="nav.proj1">SpoilerAlert — Liquidation OS</a></li>
+                                        <li><a href="#project-vision-transfer" data-i18n="nav.proj2">Vision Transfer — Visual Search &amp; MCP</a></li>
+                                        <li><a href="#project-nexad" data-i18n="nav.proj3">NexAd — Agentic Ad Firewall</a></li>
+                                    </ul>
+                                </li>
+                                <li class="hdr-nav-item"><a href="#education" data-section="education" data-i18n="nav.education">Education</a></li>
+                                <li class="hdr-nav-item"><a href="#contact" data-section="contact" data-i18n="nav.contact">Contact</a></li>
+                            </ul>
+
+                            <div class="hdr-main-actions">
+                                <button type="button" class="hdr-icon-btn" id="hdrSearchBtn" aria-label="Quick search portfolio" title="Quick search (Ctrl+K)">
+                                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                                </button>
+
+                                <div class="hdr-notif-wrap">
+                                    <button type="button" class="hdr-icon-btn" id="notifBell" aria-label="View career highlights" aria-expanded="false" aria-controls="hdrNotifPopover" title="Career highlights">
+                                        <i class="fa-regular fa-bell" aria-hidden="true"></i>
+                                        <span class="hdr-notif-badge" id="notifBadgeDesktop">3</span>
+                                    </button>
+                                    <div class="hdr-notif-popover" id="hdrNotifPopover" role="region" aria-label="Career highlights" hidden>
+                                        <div class="hdr-notif-head">
+                                            <span data-i18n="notif.title">Highlights</span>
+                                            <button type="button" class="hdr-notif-clear" id="notifClearBtn" data-i18n="notif.clear">Mark read</button>
+                                        </div>
+                                        <ul class="hdr-notif-list">
+                                            <li>
+                                                <a href="#experience">
+                                                    <strong data-i18n="notif.item1Title">4.5+ Years Engineering</strong>
+                                                    <span data-i18n="notif.item1Desc">Backend architecture, cloud scaling &amp; enterprise integrations</span>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="#projects">
+                                                    <strong data-i18n="notif.item2Title">3 Featured Production Systems</strong>
+                                                    <span data-i18n="notif.item2Desc">SpoilerAlert, Vision Transfer (MCP), and NexAd</span>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="#contact">
+                                                    <strong data-i18n="notif.item3Title">Open to Opportunities</strong>
+                                                    <span data-i18n="notif.item3Desc">Available for Senior Backend &amp; AI Systems roles</span>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <a href="https://github.com/debashishere" target="_blank" rel="noopener noreferrer" class="hdr-pill-btn hdr-pill-outline" data-i18n="nav.github">GitHub</a>
+                                <a href="#contact" class="hdr-pill-btn hdr-pill-solid" data-i18n="nav.hire">Hire Me</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ═══════════ MOBILE DUAL-TIER NAVBAR ═══════════ -->
+        <div class="hdr-navbar-mobile">
+            <div class="hdr-mobile-logo-corner">
+                <svg class="hdr-curve-bg-mobile" viewBox="0 0 106 96" preserveAspectRatio="none" aria-hidden="true">
+                    <path d="M 0,0 L 106,0 L 106,38 C 86,38 84,96 68,96 L 0,96 Z"/>
+                </svg>
+                <a href="#hero" class="nav-logo" aria-label="Mr_Roy — Back to top">
+                    <svg class="nav-logo-svg" viewBox="0 0 120 120" width="42" height="42" aria-hidden="true">
+                        <circle cx="60" cy="60" r="57" fill="none" stroke="currentColor" stroke-width="1.8" opacity="0.18"/>
+                        <polyline points="56,76 67,46 78,76" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" opacity="0.25"/>
+                        <polyline points="42,76 63,32 84,76" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" opacity="0.45"/>
+                        <polyline points="20,76 52,24 84,76" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round" opacity="0.85"/>
+                        <polygon points="20,76 52,24 84,76" fill="currentColor" opacity="0.05"/>
+                        <polyline points="46,34 52,24 58,34" fill="currentColor" opacity="0.12"/>
+                        <defs><path id="larc-m" d="M 22,88 A 50,50 0 0,0 98,88"/></defs>
+                        <text fill="currentColor" font-family="'Roboto Slab',serif" font-size="11.5" font-weight="700" letter-spacing="2">
+                            <textPath href="#larc-m" startOffset="50%" text-anchor="middle">Mr<tspan class="logo-dot">_</tspan>Roy</textPath>
+                        </text>
+                    </svg>
+                </a>
+            </div>
+            <div class="hdr-mobile-top-bar">
+                <div class="hdr-mobile-left-links">
+                    <a href="#about" data-i18n="nav.about">About</a>
+                    <a href="#projects" data-i18n="nav.projects">Projects</a>
+                    <a href="#contact" data-i18n="nav.contact">Contact</a>
+                </div>
+                <div class="hdr-mobile-right-controls">
+                    <div class="hdr-font-controls" role="group" aria-label="Font size controls">
+                        <button type="button" class="hdr-font-btn" id="ppfas-hdr-mobile-btn-decrease" data-font-action="decrease" aria-label="Decrease font size">A-</button>
+                        <button type="button" class="hdr-font-btn active" id="ppfas-hdr-mobile-btn-reset" data-font-action="reset" aria-label="Reset font size">A</button>
+                        <button type="button" class="hdr-font-btn" id="ppfas-hdr-mobile-btn-increase" data-font-action="increase" aria-label="Increase font size">A+</button>
+                    </div>
+                    <div class="hdr-lang-picker">
+                        <i class="fa-solid fa-globe hdr-lang-icon" aria-hidden="true"></i>
+                        <select class="hdr-lang-select translate-lang-select" aria-label="Select language" id="customTranslateSelectMobile">
+                            <option value="en">EN</option>
+                            <option value="hi">हिन्दी</option>
+                            <option value="bn">বাংলা</option>
+                            <option value="mr">मराठी</option>
+                            <option value="ta">தமிழ்</option>
+                        </select>
+                        <i class="fa-solid fa-chevron-down hdr-lang-caret" aria-hidden="true"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="hdr-mobile-main-bar">
+                <div class="hdr-mobile-actions">
+                    <button type="button" class="hdr-icon-btn" id="hdrMobileSearchBtn" aria-label="Quick search portfolio">
+                        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                    </button>
+                    <a href="#contact" class="hdr-pill-btn hdr-pill-solid hdr-pill-sm" data-i18n="nav.hire">Hire Me</a>
+                    <button type="button" class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="navOverlay"><span></span><span></span><span></span></button>
+                </div>
+            </div>
         </div>
     </nav>
 
-    <div class="nav-overlay" id="navOverlay">
-        <a href="#about" class="mobile-nav-link">About</a>
-        <a href="#skills" class="mobile-nav-link">Skills</a>
-        <a href="#experience" class="mobile-nav-link">Experience</a>
-        <a href="#projects" class="mobile-nav-link">Projects</a>
-        <a href="#education" class="mobile-nav-link">Education</a>
-        <a href="#contact" class="mobile-nav-link">Contact</a>
+    <!-- Quick Search Modal -->
+    <div class="hdr-search-modal" id="hdrSearchModal" role="dialog" aria-modal="true" aria-labelledby="hdrSearchTitle" hidden>
+        <div class="hdr-search-backdrop" id="hdrSearchBackdrop"></div>
+        <div class="hdr-search-dialog">
+            <div class="hdr-search-head">
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                <input type="search" id="hdrSearchInput" placeholder="Search skills, projects, experience..." aria-label="Search portfolio" autocomplete="off">
+                <span class="hdr-search-kbd" id="hdrSearchTitle">ESC</span>
+                <button type="button" class="hdr-search-close" id="hdrSearchClose" aria-label="Close search">&times;</button>
+            </div>
+            <div class="hdr-search-results" id="hdrSearchResults"></div>
+        </div>
+    </div>
+
+    <div class="nav-overlay" id="navOverlay" role="dialog" aria-modal="true" aria-label="Mobile navigation" aria-hidden="true">
+        <button type="button" class="nav-overlay-close" id="navOverlayClose" aria-label="Close menu">
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+        <a href="#hero" class="mobile-nav-link" data-i18n="nav.home">Home</a>
+        <a href="#about" class="mobile-nav-link" data-i18n="nav.about">About</a>
+        <a href="#skills" class="mobile-nav-link" data-i18n="nav.skills">Skills</a>
+        <a href="#experience" class="mobile-nav-link" data-i18n="nav.experience">Experience</a>
+        <a href="#projects" class="mobile-nav-link" data-i18n="nav.projects">Projects</a>
+        <a href="#education" class="mobile-nav-link" data-i18n="nav.education">Education</a>
+        <a href="#contact" class="mobile-nav-link" data-i18n="nav.contact">Contact</a>
         <div class="overlay-actions">
-            <a href="mailto:debashishere007@email.com" class="nav-action-btn"><i class="fa-solid fa-envelope"></i> Email Me</a>
+            <a href="mailto:debashishere007@email.com" class="nav-action-btn"><i class="fa-solid fa-envelope"></i> <span data-i18n="nav.emailMe">Email Me</span></a>
         </div>
     </div>
 
@@ -64,16 +247,16 @@
         </div>
         <div class="hero-glass-box" id="heroGlassBox">
             <div class="hero-content hero-glass-card" id="heroGlassCard">
-                <p class="hero-stagger hero-intro">Hey, Myself</p>
+                <p class="hero-stagger hero-intro" data-i18n="hero.intro">Hey, Myself</p>
                 <h1 class="hero-stagger hero-name">
                     <span class="hero-first">Debashis</span>
                     <span class="hero-last accent">Roy</span>
                 </h1>
                 <p class="hero-stagger hero-role"><span id="typewriter"></span><span class="cursor"></span></p>
-                <p class="hero-stagger hero-desc">Software Engineer specializing in scalable solution architecture, cloud infrastructure, and building scalable systems that drive enterprise-grade products.</p>
+                <p class="hero-stagger hero-desc" data-i18n="hero.desc">Software Engineer specializing in scalable solution architecture, cloud infrastructure, and building scalable systems that drive enterprise-grade products.</p>
                 <div class="hero-stagger hero-ctas">
-                    <a href="#projects" class="btn-primary">View Projects <i class="fa-solid fa-arrow-right"></i></a>
-                    <a href="#contact" class="btn-secondary">Get in Touch <i class="fa-solid fa-paper-plane"></i></a>
+                    <a href="#projects" class="btn-primary"><span data-i18n="hero.ctaProjects">View Projects</span> <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#contact" class="btn-secondary"><span data-i18n="hero.ctaContact">Get in Touch</span> <i class="fa-solid fa-paper-plane"></i></a>
                 </div>
             </div>
         </div>
@@ -82,18 +265,18 @@
     <!-- ═══════════ ABOUT ═══════════ -->
     <section class="about" id="about">
         <div class="container">
-            <div class="section-label reveal">About</div>
+            <div class="section-label reveal" data-i18n="about.label">About</div>
             <div class="about-grid">
                 <div class="about-text reveal reveal-delay-1">
-                    <p>I'm a <strong>Software Engineer</strong> with deep expertise in backend systems, cloud-native architecture, and product engineering. Over 3+ years at <strong>InsuredMine</strong>, I led the re-architecture of core reporting modules, built automated scaling services, and owned enterprise integrations with platforms like AMS360, Sagitta, and NowCerts.</p>
-                    <p>I thrive at the intersection of <strong>technical depth and cross-functional leadership</strong> — mentoring developers, collaborating with customer success teams, and translating complex client needs into robust, scalable solutions. I'm also passionate about leveraging <strong>AI and modern tooling</strong> to accelerate development workflows.</p>
-                    <p>Before InsuredMine, I co-built the MVP for an ed-tech learning platform at <strong>Nawvel</strong>, driving the entire backend from ideation to production using NestJS and TypeScript.</p>
+                    <p data-i18n-html="about.p1">I'm a <strong>Software Engineer</strong> with deep expertise in backend systems, cloud-native architecture, and product engineering. Over 3+ years at <strong>InsuredMine</strong>, I led the re-architecture of core reporting modules, built automated scaling services, and owned enterprise integrations with platforms like AMS360, Sagitta, and NowCerts.</p>
+                    <p data-i18n-html="about.p2">I thrive at the intersection of <strong>technical depth and cross-functional leadership</strong> — mentoring developers, collaborating with customer success teams, and translating complex client needs into robust, scalable solutions. I'm also passionate about leveraging <strong>AI and modern tooling</strong> to accelerate development workflows.</p>
+                    <p data-i18n-html="about.p3">Before InsuredMine, I co-built the MVP for an ed-tech learning platform at <strong>Nawvel</strong>, driving the entire backend from ideation to production using NestJS and TypeScript.</p>
                 </div>
                 <div class="about-stats reveal reveal-delay-2">
-                    <div class="stat-card"><div class="stat-number">4.5+</div><div class="stat-label">Years Experience</div></div>
-                    <div class="stat-card"><div class="stat-number">15+</div><div class="stat-label">Technologies</div></div>
-                    <div class="stat-card"><div class="stat-number">5+</div><div class="stat-label">AMS Integrations</div></div>
-                    <div class="stat-card"><div class="stat-number">5+</div><div class="stat-label">Developers Mentored</div></div>
+                    <div class="stat-card"><div class="stat-number">4.5+</div><div class="stat-label" data-i18n="about.stat1">Years Experience</div></div>
+                    <div class="stat-card"><div class="stat-number">15+</div><div class="stat-label" data-i18n="about.stat2">Technologies</div></div>
+                    <div class="stat-card"><div class="stat-number">5+</div><div class="stat-label" data-i18n="about.stat3">AMS Integrations</div></div>
+                    <div class="stat-card"><div class="stat-number">5+</div><div class="stat-label" data-i18n="about.stat4">Developers Mentored</div></div>
                 </div>
             </div>
         </div>
@@ -102,9 +285,9 @@
     <!-- ═══════════ SKILLS ═══════════ -->
     <section class="skills" id="skills">
         <div class="container">
-            <div class="section-label reveal">Skills</div>
-            <h2 class="section-title reveal reveal-delay-1">Technologies & tools</h2>
-            <p class="section-subtitle reveal reveal-delay-1" style="margin-bottom:48px;">A curated map of the technologies, platforms, and tools I use to build and ship production-grade software.</p>
+            <div class="section-label reveal" data-i18n="skills.label">Skills</div>
+            <h2 class="section-title reveal reveal-delay-1" data-i18n="skills.title">Technologies &amp; tools</h2>
+            <p class="section-subtitle reveal reveal-delay-1" style="margin-bottom:48px;" data-i18n="skills.subtitle">A curated map of the technologies, platforms, and tools I use to build and ship production-grade software.</p>
             <div class="skills-grid">
                 <div class="skill-category reveal reveal-delay-2">
                     <div class="skill-cat-header">
@@ -173,8 +356,8 @@
     <!-- ═══════════ EXPERIENCE ═══════════ -->
     <section class="experience" id="experience">
         <div class="container">
-            <div class="section-label reveal">Experience</div>
-            <h2 class="section-title reveal reveal-delay-1">Where I've worked</h2>
+            <div class="section-label reveal" data-i18n="exp.label">Experience</div>
+            <h2 class="section-title reveal reveal-delay-1" data-i18n="exp.title">Where I've worked</h2>
             <div class="exp-list">
                 <div class="exp-card reveal reveal-delay-2">
                     <div class="exp-header">
@@ -235,12 +418,12 @@
     <!-- ═══════════ PROJECTS ═══════════ -->
     <section class="projects" id="projects">
         <div class="container">
-            <div class="section-label reveal">Projects</div>
-            <h2 class="section-title reveal reveal-delay-1">Selected work</h2>
-            <p class="projects-subtitle reveal reveal-delay-1">Full-stack platforms and distributed systems built from ideation to production.</p>
+            <div class="section-label reveal" data-i18n="proj.label">Projects</div>
+            <h2 class="section-title reveal reveal-delay-1" data-i18n="proj.title">Selected work</h2>
+            <p class="projects-subtitle reveal reveal-delay-1" data-i18n="proj.subtitle">Full-stack platforms and distributed systems built from ideation to production.</p>
 
             <div class="projects-list">
-                <article class="project-card reveal reveal-delay-2">
+                <article class="project-card reveal reveal-delay-2" id="project-spoileralert">
                     <div class="project-card-accent" aria-hidden="true"></div>
 
                     <div class="project-header">
@@ -340,7 +523,7 @@
                     </div>
                 </article>
 
-                <article class="project-card reveal reveal-delay-2">
+                <article class="project-card reveal reveal-delay-2" id="project-vision-transfer">
                     <div class="project-card-accent" aria-hidden="true"></div>
 
                     <div class="project-header">
@@ -435,7 +618,7 @@
                     </div>
                 </article>
 
-                <article class="project-card reveal reveal-delay-2">
+                <article class="project-card reveal reveal-delay-2" id="project-nexad">
                     <div class="project-card-accent" aria-hidden="true"></div>
 
                     <div class="project-header">
@@ -542,15 +725,15 @@
     <!-- ═══════════ EDUCATION ═══════════ -->
     <section class="education" id="education">
         <div class="container">
-            <div class="section-label reveal">Education</div>
-            <h2 class="section-title reveal reveal-delay-1">Academic background</h2>
+            <div class="section-label reveal" data-i18n="edu.label">Education</div>
+            <h2 class="section-title reveal reveal-delay-1" data-i18n="edu.title">Academic background</h2>
             <div class="edu-grid">
-                <div class="edu-card reveal reveal-delay-2"><div class="edu-degree">Bachelor of Technology in Information Technology</div><div class="edu-school">University of Kalyani</div><div class="edu-date">2016 – 2020</div><div class="edu-location">Kalyani, West Bengal, India</div></div>
-                <div class="edu-card reveal reveal-delay-3"><div class="edu-degree">Higher Secondary Education</div><div class="edu-school">Arcadia Academy</div><div class="edu-date">2014 – 2016</div><div class="edu-location">Kota, Rajasthan, India</div></div>
+                <div class="edu-card reveal reveal-delay-2"><div class="edu-degree" data-i18n="edu.btech">Bachelor of Technology in Information Technology</div><div class="edu-school" data-i18n="edu.kalyani">University of Kalyani</div><div class="edu-date">2016 – 2020</div><div class="edu-location" data-i18n="edu.kalyaniLoc">Kalyani, West Bengal, India</div></div>
+                <div class="edu-card reveal reveal-delay-3"><div class="edu-degree" data-i18n="edu.hs">Higher Secondary Education</div><div class="edu-school" data-i18n="edu.arcadia">Arcadia Academy</div><div class="edu-date">2014 – 2016</div><div class="edu-location" data-i18n="edu.arcadiaLoc">Kota, Rajasthan, India</div></div>
             </div>
             <div class="courses-section reveal reveal-delay-3">
-                <div class="section-label">Certifications</div>
-                <h3 class="section-title" style="font-size:1.45rem;margin-bottom:22px;">Courses & Training</h3>
+                <div class="section-label" data-i18n="edu.certLabel">Certifications</div>
+                <h3 class="section-title" style="font-size:1.45rem;margin-bottom:22px;" data-i18n="edu.certTitle">Courses &amp; Training</h3>
                 <div class="course-item"><i class="fa-solid fa-certificate"></i><span>Python for Everybody Specialization (5-Course Series) — Coursera</span><span class="course-date">Apr 2020</span></div>
                 <div class="course-item"><i class="fa-solid fa-certificate"></i><span>Data Science Summer Training (21-Day Intensive Program) — University of Kalyani</span><span class="course-date">Jul 2019</span></div>
             </div>
@@ -560,40 +743,47 @@
     <!-- ═══════════ CONTACT ═══════════ -->
     <section class="contact" id="contact">
         <div class="container section-center">
-            <div class="section-label reveal">Contact</div>
-            <h2 class="section-title reveal reveal-delay-1">Let's work together</h2>
-            <p class="section-subtitle reveal reveal-delay-2">Engineering the backbone of products that businesses depend on.</p>
+            <div class="section-label reveal" data-i18n="contact.label">Contact</div>
+            <h2 class="section-title reveal reveal-delay-1" data-i18n="contact.title">Let's work together</h2>
+            <p class="section-subtitle reveal reveal-delay-2" data-i18n="contact.subtitle">Engineering the backbone of products that businesses depend on.</p>
             <div class="contact-grid reveal reveal-delay-3">
                 <div class="contact-card" data-value="debashishere007@email.com">
                     <div class="cc-icon"><i class="fa-solid fa-envelope"></i></div>
-                    <div class="cc-content"><div class="cc-label">Email</div><div class="cc-hint">Click to reveal</div><div class="cc-value">debashishere007@email.com</div><div class="cc-actions"><button class="cc-btn cc-copy"><i class="fa-regular fa-copy"></i> Copy</button><a href="mailto:debashishere007@email.com" class="cc-btn cc-open"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open</a></div></div>
+                    <div class="cc-content"><div class="cc-label" data-i18n="contact.email">Email</div><div class="cc-hint" data-i18n="contact.reveal">Click to reveal</div><div class="cc-value">debashishere007@email.com</div><div class="cc-actions"><button class="cc-btn cc-copy"><i class="fa-regular fa-copy"></i> <span data-i18n="contact.copy">Copy</span></button><a href="mailto:debashishere007@email.com" class="cc-btn cc-open"><i class="fa-solid fa-arrow-up-right-from-square"></i> <span data-i18n="contact.open">Open</span></a></div></div>
                 </div>
                 <div class="contact-card" data-value="+91 7003637367">
                     <div class="cc-icon"><i class="fa-solid fa-phone"></i></div>
-                    <div class="cc-content"><div class="cc-label">Phone</div><div class="cc-hint">Click to reveal</div><div class="cc-value">Let's have a Talk</div><div class="cc-actions"><button class="cc-btn cc-copy"><i class="fa-regular fa-copy"></i> Copy</button><a href="tel:+917003637367" class="cc-btn cc-open"><i class="fa-solid fa-phone"></i> Call</a></div></div>
+                    <div class="cc-content"><div class="cc-label" data-i18n="contact.phone">Phone</div><div class="cc-hint" data-i18n="contact.reveal">Click to reveal</div><div class="cc-value" data-i18n="contact.phoneVal">Let's have a Talk</div><div class="cc-actions"><button class="cc-btn cc-copy"><i class="fa-regular fa-copy"></i> <span data-i18n="contact.copy">Copy</span></button><a href="tel:+917003637367" class="cc-btn cc-open"><i class="fa-solid fa-phone"></i> <span data-i18n="contact.call">Call</span></a></div></div>
                 </div>
                 <div class="contact-card" data-value="https://github.com/debashishere">
                     <div class="cc-icon"><i class="fa-brands fa-github"></i></div>
-                    <div class="cc-content"><div class="cc-label">GitHub</div><div class="cc-hint">Click to reveal</div><div class="cc-value">github.com/debashishere</div><div class="cc-actions"><button class="cc-btn cc-copy"><i class="fa-regular fa-copy"></i> Copy</button><a href="https://github.com/debashishere" target="_blank" class="cc-btn cc-open"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open</a></div></div>
+                    <div class="cc-content"><div class="cc-label">GitHub</div><div class="cc-hint" data-i18n="contact.reveal">Click to reveal</div><div class="cc-value">github.com/debashishere</div><div class="cc-actions"><button class="cc-btn cc-copy"><i class="fa-regular fa-copy"></i> <span data-i18n="contact.copy">Copy</span></button><a href="https://github.com/debashishere" target="_blank" class="cc-btn cc-open"><i class="fa-solid fa-arrow-up-right-from-square"></i> <span data-i18n="contact.open">Open</span></a></div></div>
                 </div>
                 <div class="contact-card" data-value="https://www.linkedin.com/in/debashishere">
                     <div class="cc-icon"><i class="fa-brands fa-linkedin-in"></i></div>
-                    <div class="cc-content"><div class="cc-label">LinkedIn</div><div class="cc-hint">Click to reveal</div><div class="cc-value">linkedin.com/in/debashishere</div><div class="cc-actions"><button class="cc-btn cc-copy"><i class="fa-regular fa-copy"></i> Copy</button><a href="https://www.linkedin.com/in/debashishere" target="_blank" class="cc-btn cc-open"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open</a></div></div>
+                    <div class="cc-content"><div class="cc-label">LinkedIn</div><div class="cc-hint" data-i18n="contact.reveal">Click to reveal</div><div class="cc-value">linkedin.com/in/debashishere</div><div class="cc-actions"><button class="cc-btn cc-copy"><i class="fa-regular fa-copy"></i> <span data-i18n="contact.copy">Copy</span></button><a href="https://www.linkedin.com/in/debashishere" target="_blank" class="cc-btn cc-open"><i class="fa-solid fa-arrow-up-right-from-square"></i> <span data-i18n="contact.open">Open</span></a></div></div>
                 </div>
                 <div class="contact-card" data-value="CoochBehar, India">
                     <div class="cc-icon"><i class="fa-solid fa-location-dot"></i></div>
-                    <div class="cc-content"><div class="cc-label">Location</div><div class="cc-hint">Click to reveal</div><div class="cc-value">CoochBehar, India</div><div class="cc-actions"><button class="cc-btn cc-copy"><i class="fa-regular fa-copy"></i> Copy</button><a href="https://www.google.com/maps/search/CoochBehar+India" target="_blank" class="cc-btn cc-open"><i class="fa-solid fa-arrow-up-right-from-square"></i> Map</a></div></div>
+                    <div class="cc-content"><div class="cc-label" data-i18n="contact.location">Location</div><div class="cc-hint" data-i18n="contact.reveal">Click to reveal</div><div class="cc-value" data-i18n="contact.locationVal">CoochBehar, India</div><div class="cc-actions"><button class="cc-btn cc-copy"><i class="fa-regular fa-copy"></i> <span data-i18n="contact.copy">Copy</span></button><a href="https://www.google.com/maps/search/CoochBehar+India" target="_blank" class="cc-btn cc-open"><i class="fa-solid fa-arrow-up-right-from-square"></i> <span data-i18n="contact.map">Map</span></a></div></div>
                 </div>
             </div>
         </div>
     </section>
 
     <footer class="footer">
-        <div class="footer-text">Designed & built by Debashis Roy</div>
-        <div class="footer-socials">
-            <a href="https://github.com/debashishere" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/debashishere" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-            <a href="mailto:debashishere007@email.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <div class="footer-corner">
+            <svg class="footer-curve-bg" viewBox="0 0 118 102" preserveAspectRatio="none" aria-hidden="true">
+                <path fill="#ffffff" d="M 118,0 L 118,102 L 0,102 C 56,102 62,0 118,0 Z"/>
+            </svg>
+            <div class="footer-corner-content">
+                <div class="footer-text" data-i18n="footer.text">Designed &amp; built by Debashis Roy</div>
+                <div class="footer-socials">
+                    <a href="https://github.com/debashishere" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/debashishere" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="mailto:debashishere007@email.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
         </div>
     </footer>
 
